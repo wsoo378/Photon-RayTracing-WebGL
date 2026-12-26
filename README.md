@@ -1,6 +1,6 @@
 # 伪光线追踪 (Pseudo Ray Tracing WebGL)
 
-基于 WebGL 片元着色器的单文件伪光线追踪演示，面向移动端 WebView / WebCat 环境优化
+基于 WebGL 片元着色器的单文件伪光线追踪演示
 
 下载去 Releases，因为中国连 git 服务器上传太慢了
 
